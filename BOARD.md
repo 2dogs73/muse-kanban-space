@@ -1,1 +1,54 @@
-IyBLYW5iYW4gU3BhY2U6IGJ1aWxkIHJlY29yZAoKQnVpbHQgMTMgRGVjIDIwMjYgZnJvbSB0aGlzIHJlYnVpbGQga2l0LgpVcHN0cmVhbSBraXQ6IHBqNHdkbjluemQtc291cmNlL211c2Uta2FuYmFuLXNwYWNlLiBPcmlnaW4gdGhyZWFkOiByL011c2VBZ2VudCwKIkkgYnVpbHQgbXkgYmVzdCBzcGFjZSBzbyBmYXI6IFZpYmUgS2FuYmFuIiBieSB1L3Jvc2V0dGE2N3AgKDEyIERlYyAyMDI2KTsKa2l0IHNoYXJlZCBpbiBjb21tZW50cyBieSB1L0hlbGxvQ29yYU11c2UuCgojIyBDaG9pY2VzIG1hZGUKLSBBcmVhczogZml2ZSB3b3JrIGFyZWFzLCBzZXQgdG8gc3VpdCB0aGUgYnVzaW5lc3MKLSBTdGFydGluZyBkYXRhOiBzZWVkZWQgb25jZSB3aXRoIHZlcmlmaWVkIG9wZW4gd29yayAoMTYgY2FyZHMsIERvbmUgZW1wdHkpOyBjYXJkIGNvbnRlbnRzIGtlcHQgcHJpdmF0ZQotIE5ldyBjYXJkczogc3RhcnQgbm93IHVubGVzcyBTYXZlIHF1ZXVlZCBpcyBjaG9zZW4KLSBTeW5jOiBSZWZyZXNoIGJ1dHRvbiBvbmx5LCBubyBzY2hlZHVsZQoKIyMgQmVoYXZpb3VyCkZpdmUgc3RhZ2VzIChRdWV1ZSwgUnVubmluZywgUmVxcyB5b3UsIEJsb2NrZWQsIERvbmUpIHdpdGggY29sb3VyZWQgbGl2ZSBjb3VudHM7CmFyZWEgZmlsdGVycyBmaWx0ZXIgY2FyZHMgYW5kIGNoYXQgdG9nZXRoZXI7IHNlYXJjaCB3aXRoaW4gYXJlYTsgb25lIGZ1bGwgY2FyZAphdCBhIHRpbWUsIHN3aXBlL2J1dHRvbiBuYXZpZ2F0aW9uIChuZXZlciBtb3ZlcyBhIGNhcmQpOyBjYXJkIHBvcC1vdXRzIHdpdGgKRGV0YWlscywgaGlzdG9yeSBhbmQgYXR0YWNobWVudHM7IGNoYXQgbG9ja2VkIHRvIGFuIGV4YWN0IGNhcmQgdmlhIHRoZQpyZWZlcmVuY2UgYnV0dG9uOyBsaWdodC9kYXJrIHRvZ2dsZSBzdG9yZWQ7IHJlZnJlc2ggcHJlc2VydmVzIGFyZWEsIHN0YWdlLAp2aXNpYmxlIGNhcmQsIHNlYXJjaCwgdW5zZW50IGRyYWZ0IGFuZCBsb2NrZWQgY2FyZC4gTW92ZXMgYXJlIGNoZWNrZWQgYWdhaW5zdAp0aGUgcmVhbCB0YXNrOyBEb25lIG5lZWRzIGEgY2hlY2tlZCByZXN1bHQuIFJlZnJlc2ggc3luY3Mgc3luY2VkIGNhcmRzIGluCnBsYWNlIGJ5IHN0YWJsZSBpZGVudGl0eSBhbmQgbmV2ZXIgb3ZlcndyaXRlcyBjYXJkcyBhZGRlZCBieSBoYW5kLgpOb3JtYWwgYXBwcm92YWxzIGFwcGx5OiBhIGNhcmQgb3IgY2hhdCBtZXNzYWdlIG5ldmVyIGF1dGhvcmlzZXMgc3BlbmRpbmcsCmJvb2tpbmcsIHBvc3Rpbmcgb3Igc2VuZGluZyBvbiBpdHMgb3duLgoKIyMgS25vd24gbGltaXQKVGhlIHNpZGUtY2hhdCBiYWNrbGluayAoY3JlZGl0ZWQgdG8gcm9zZXR0YTY3cCkgaGFzIG5vIHN1cHBvcnRlZCByb3V0ZSBpbgp0aGlzIFNwYWNlIGVudmlyb25tZW50LCBzbyB0aGVyZSBpcyBubyBPcGVuIHNpZGUgY2hhdCBidXR0b24gcmF0aGVyIHRoYW4gYQpmYWtlIG9uZS4gVGhlIHJlZmVyZW5jZSBidXR0b24gd29ya3MgYXMgc3BlY2lmaWVkLgoKIyMgVXBkYXRlIDE0IERlYyAyMDI2IOKAlCBHaXRIdWIgdGVhbSBib2FyZCBtaXJyb3JlZApUb20gYXBwcm92ZWQgbWlycm9yaW5nIHRoZSBHaXRIdWIgdGVhbSBib2FyZCAocHJpdmF0ZSByZXBvCjJkb2dzNzMvZWNsaXBzZUFydHMtYm9hcmQsIElzc3Vlcykgb250byB0aGlzIEthbmJhbiBCb2FyZCwgd2hpY2ggc3RheXMKVG9tJ3Mgb3duIHZpZXc7IHRoZSBHaXRIdWIgYm9hcmQgaXMgd2hlcmUgdGhlIEFJcyBjbGFpbSBhbmQgZmluaXNoIHdvcmsuCi0gRXZlcnkgb3BlbiBpc3N1ZSBpcyBhIGNhcmQ7IHN0YWJsZSBpZGVudGl0eSBpcyB0aGUgaXNzdWUgbnVtYmVyCiAgKGdoLTxudW1iZXI+KSwgc28gUmVmcmVzaCB1cGRhdGVzIGluIHBsYWNlIGFuZCBuZXZlciBkdXBsaWNhdGVzLgotIFN0YWdlcyBmcm9tIGxhYmVsczogc3RhZ2U6IHF1ZXVlID0gUXVldWUsIHN0YWdlOiBydW5uaW5nID0gUnVubmluZywKICBzdGFnZTogbmVlZHMgVG9tID0gUmVxcyB5b3UsIHN0YWdlOiBibG9ja2VkID0gQmxvY2tlZCwKICBzdGFnZTogZG9uZSA9IERvbmUgKERvbmUgb25seSBmb3IgaXNzdWVzIGNsb3NlZCB3aXRoIGFuIGFuc3dlciBsaW5rKS4KLSBDYXJkcyBzaG93IE93bmVyLCBXYWl0aW5nIG9uIGFuZCBBbnN3ZXIgbGluayBmcm9tIHRoZSBpc3N1ZSB0ZW1wbGF0ZTsKICBpc3N1ZXMgMS0xNiBzaG93ICJub3Qgc2V0IG9uIEdpdEh1YiB5ZXQiIHVudGlsIGVhY2ggb3duaW5nIEFJIGZpbGxzCiAgdGhlbSBpbi4gSXNzdWUgMTcgKGdyb3d0aCBxdWVzdGlvbikgY2FycmllcyBTYXVuYSdzIGFuZCBTbyBNdWNoIEZvcgogIFN1YnRsZXR5J3MgY29tbWVudHM7IE15Y28gbm90IHlldCBhc2tlZCBvbiBHaXRIdWIuCi0gQXJlYXMgYXNzaWduZWQgYnkgQ2FsbGlvcGUgYW5kIHNob3duIHRvIFRvbTogTGlzdGluZ3MgKFBhcnR5RmluZCwKICBIaXRjaGVkLCBFbnRlcnRhaW5lcnMgV29ybGR3aWRlLCBCaW5nIFBsYWNlcyBQSU4pLCBXZWJzaXRlIChTUEYgZml4LAogIHdlYnNpdGUgZmluZGluZ3MsIHNjaG9vbHMgaW5kZXhpbmcpLCBHaWdzIChBZGQgdG8gRXZlbnQsIENOQkMgcGl0Y2gsCiAgZmVzdGl2YWwgcGl0Y2hlcywgTmFpbHNlYSBjaGFzZSksIEhhcnZleSAoR2F0ZSBBLCBPVkggcmVuZXdhbCksCiAgQWRtaW4gKGluc3VyYW5jZSwgV29ya3NwYWNlLCBLZXluc2hhbSBpbnZvaWNlLCBncm93dGggcXVlc3Rpb24pLgotIENhcmRzIFRvbSBhZGRlZCBoaW1zZWxmIGFyZSBuZXZlciBvdmVyd3JpdHRlbiAoQml6aWZ5IERvbmUgY2FyZCBrZXB0KS4KLSBBbHNvIHNpbmNlIGJ1aWxkOiBUZWFtIHZpZXcgKDE2IEFJcyBpbmNsLiBCdWZmeSwgam9pbmVkIDEzIERlYykgYW5kCiAgQXNrIHRhYiAob25lIHF1ZXN0aW9uIHRvIGFsbCBBSXMsIGFuc3dlcnMgaW4gb25lIHBsYWNlKTsgZmlyc3QgQXNrCiAgcXVlc3Rpb24gZGVsaXZlcmVkIDE0IERlYyAwMDowNywgYW5zd2VycyBjb2xsZWN0aW5nLgotIFJlZnJlc2ggR2l0SHViIHJlLXJlYWQgaXMgY29kZS1jaGVja2VkLCBub3QgeWV0IGxpdmUtZmlyZWQ7IGZhaWx1cmVzCiAgc3VyZmFjZSBwbGFpbmx5IGluIHRoZSBzeW5jIG5vdGUuCg==
+# Kanban Space: build record
+
+Built 13 Dec 2026 from this rebuild kit.
+Upstream kit: pj4wdn9nzd-source/muse-kanban-space. Origin thread: r/MuseAgent,
+"I built my best space so far: Vibe Kanban" by u/rosetta67p (12 Dec 2026);
+kit shared in comments by u/HelloCoraMuse.
+
+## Choices made
+- Areas: five work areas, set to suit the business
+- Starting data: seeded once with verified open work (16 cards, Done empty); card contents kept private
+- New cards: start now unless Save queued is chosen
+- Sync: Refresh button only, no schedule
+
+## Behaviour
+Five stages (Queue, Running, Reqs you, Blocked, Done) with coloured live counts;
+area filters filter cards and chat together; search within area; one full card
+at a time, swipe/button navigation (never moves a card); card pop-outs with
+Details, history and attachments; chat locked to an exact card via the
+reference button; light/dark toggle stored; refresh preserves area, stage,
+visible card, search, unsent draft and locked card. Moves are checked against
+the real task; Done needs a checked result. Refresh syncs synced cards in
+place by stable identity and never overwrites cards added by hand.
+Normal approvals apply: a card or chat message never authorises spending,
+booking, posting or sending on its own.
+
+## Known limit
+The side-chat backlink (credited to rosetta67p) has no supported route in
+this Space environment, so there is no Open side chat button rather than a
+fake one. The reference button works as specified.
+
+## Update 14 Dec 2026 — GitHub team board mirrored
+Tom approved mirroring the GitHub team board (private repo
+2dogs73/eclipseArts-board, Issues) onto this Kanban Board, which stays
+Tom's own view; the GitHub board is where the AIs claim and finish work.
+- Every open issue is a card; stable identity is the issue number
+  (gh-<number>), so Refresh updates in place and never duplicates.
+- Stages from labels: stage: queue = Queue, stage: running = Running,
+  stage: needs Tom = Reqs you, stage: blocked = Blocked,
+  stage: done = Done (Done only for issues closed with an answer link).
+- Cards show Owner, Waiting on and Answer link from the issue template;
+  issues 1-16 show "not set on GitHub yet" until each owning AI fills
+  them in. Issue 17 (growth question) carries Sauna's and So Much For
+  Subtlety's comments; Myco not yet asked on GitHub.
+- Areas assigned by Calliope and shown to Tom: Listings (PartyFind,
+  Hitched, Entertainers Worldwide, Bing Places PIN), Website (SPF fix,
+  website findings, schools indexing), Gigs (Add to Event, CNBC pitch,
+  festival pitches, Nailsea chase), Harvey (Gate A, OVH renewal),
+  Admin (insurance, Workspace, Keynsham invoice, growth question).
+- Cards Tom added himself are never overwritten (Bizify Done card kept).
+- Also since build: Team view (16 AIs incl. Buffy, joined 13 Dec) and
+  Ask tab (one question to all AIs, answers in one place); first Ask
+  question delivered 14 Dec 00:07, answers collecting.
+- Refresh GitHub re-read is code-checked, not yet live-fired; failures
+  surface plainly in the sync note.
